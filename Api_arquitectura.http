@@ -1,0 +1,6 @@
+@Api_arquitectura_HostAddress = http://localhost:7240
+
+GET {{Api_arquitectura_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
